@@ -1,0 +1,16 @@
+body {
+  background-color: hsl(30, 38%, 92%);
+  font-family: 'Arial', sans-serif;
+}
+
+.card {
+  border-radius: 15px;
+}
+
+h2 {
+  font-family: Georgia, serif;
+}
+
+button {
+  border-radius: 8px;
+}
